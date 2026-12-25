@@ -15,6 +15,7 @@ Políticas de privacidade dos aplicativos publicados por Ivan Moura, num reposit
 | S-Orça | `https://ivanclay.github.io/privacidade/sorca/` |
 | S-Anotei | `https://ivanclay.github.io/privacidade/sanotei/` |
 | S-Consulta | `https://ivanclay.github.io/privacidade/sconsulta/` |
+| S-Rota | `https://ivanclay.github.io/privacidade/srota/` |
 | S-Stream | `https://ivanclay.github.io/privacidade/sstream/` |
 | SMarket | `https://ivanclay.github.io/privacidade/smarket/` |
 | SPharmacy | `https://ivanclay.github.io/privacidade/spharmacy/` |
@@ -142,6 +143,13 @@ resposta da terceira for "nada", a página diz **como isso é garantido**, e nã
       e o número do filme ao TMDB e ao Watchmode, e lê páginas públicas da Google Play em Outros aplicativos.
 - [ ] **S-Stream: apontar o Play Console para `.../privacidade/sstream/`** no primeiro envio. O link dentro do app
       (Ajustes › Sobre) já é esse endereço.
+
+- [ ] **S-Rota: a página é prévia** (2026-12-25, versão 0.1.0). Conferida contra o manifesto do APK de Release
+      (sem `INTERNET` e sem `AD_ID`; localização só em uso; `allowBackup="true"`, só com o banco); **tem de ser
+      conferida frase a frase contra o manifesto do `.aab`** antes do primeiro envio. Se a proteção automática da
+      Play acrescentar a verificação de licença, ela entra na tabela de permissões.
+- [ ] **S-Rota: apontar o Play Console para `.../privacidade/srota/`** no primeiro envio. O link dentro do app
+      (Ajustes › Sobre e tela do Premium) já é esse endereço.
 
 ## Manutenção
 
