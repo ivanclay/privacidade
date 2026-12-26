@@ -76,7 +76,9 @@ resposta da terceira for "nada", a página diz **como isso é garantido**, e nã
 - [x] ~~Preencher o e-mail de contato em `caderno/index.html`~~ · feito em 2026-09-02.
 - [x] ~~Ligar o GitHub Pages~~ · feito em 2026-09-02.
 - [ ] Conferir a página no celular antes de colar o endereço no Play Console.
-- [ ] SMarket: conferir a data, a versão e o e-mail de contato do topo da página.
+- [x] SMarket: data, versão e e-mail conferidos, e a página passou a descrever Outros aplicativos, a compra
+      sem nota e o link do Preço da Hora (2026-12-26). Permissões conferidas contra o manifesto do build Release.
+- [ ] **SMarket: conferir a página contra o manifesto do `.aab`** e rever o Data safety antes do próximo envio.
 - [ ] **SPharmacy: apontar o Play Console para `.../privacidade/spharmacy/`.** O aplicativo
       ainda não foi submetido, e a página é **exigida** pela loja — sem ela a distribuição não
       anda.
